@@ -1,6 +1,8 @@
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
 # youtube_custom_component
 ### **This fork is modified to work alongside with the [official Youtube integration](https://www.home-assistant.io/integrations/youtube/)**
+
+Based on [compton2012/hacsyoutubelive](https://github.com/compton2012/hacsyoutubelive) and [custom-components/youtube](https://github.com/custom-components/youtube).
 #
 
 _A platform which give you info about the newest video on a channel._
