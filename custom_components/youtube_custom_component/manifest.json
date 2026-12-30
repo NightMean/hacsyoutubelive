@@ -1,10 +1,12 @@
 {
   "domain": "youtube_custom_component",
   "name": "Youtube_Sensor_custom",
-  "version": "0.0.0",
-  "documentation": "https://github.com/NightMean/hacsyoutubelive/",
+  "codeowners": [
+    "@pinkywafer"
+  ],
   "dependencies": [],
-  "codeowners": ["@pinkywafer"],
+  "documentation": "https://github.com/NightMean/hacsyoutubelive/",
+  "iot_class": "cloud_polling",
   "requirements": [],
-  "iot_class": "cloud_polling"
+  "version": "0.0.0"
 }
